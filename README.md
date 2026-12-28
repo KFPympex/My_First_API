@@ -1,21 +1,22 @@
-# My-First-API
+# My_First_API
 
-## Comando para instalar FASTAPI
-- pip install "fastapi[standard]"
+Primera API con [FastAPI](https://fastapi.tiangolo.com): parámetros en la ruta y en la consulta.
 
-## Comando para mostrar version
-- pip freeze
+| Método | Ruta | Respuesta |
+| -- | -- | -- |
+| GET | `/inicio` | `{"Hello": "World"}` |
+| GET | `/items/{item_id}?q=texto` | El ID y el texto recibidos |
+| GET | `/parametros/{nombre}` | El nombre recibido |
+| GET | `/incremento/{numero}` | El número más uno |
+| GET | `/suma?num1=5&num2=10` | La suma |
 
-## Comando para ejecutar API
-- fastapi dev main.py
+## Uso
 
-## Para gaurdar los archivos nuevos en el repositorio
----git add .---
----git commit -m "UPDATE README"---
----git push -u origin main---
+```shell
+python -m venv .venv
+source .venv/bin/activate      # En Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+fastapi dev main.py            # Ctrl+C para salir
+```
 
-## Salir de la APPI
-- Ctrl-c
-
-
-curl -X 'GET' 'https://8000-kfpympex-myfirstapi-3yhhl9kxkgs.ws-us116.gitpod.io/inicio' -H 'accept: application/json'
+La documentación interactiva está en `http://localhost:8000/docs`.

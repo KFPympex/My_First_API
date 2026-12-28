@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Claves y configuración local (nunca se suben)
+.env
+.env.*
+!.env.example
